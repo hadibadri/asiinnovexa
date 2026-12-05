@@ -4,35 +4,78 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>ASI Innovexa</title>
-  <meta name="description" content="ASI Innovexa is one accountable partner for federal, state and commercial teams: GovCon proposal writing, capture, GSA schedules and certifications, cleared and technical staffing, and the technology that delivers on the contract.">
-  <meta name="theme-color" content="#0E1120">
+  <meta name="description" content="ASI Innovexa helps teams win contracts and deliver them: capture management, proposal writing, web development, software design, IT consulting, IT staffing and recruitment process outsourcing (RPO).">
+  <meta name="theme-color" content="#EEF1F4">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200..500&family=Newsreader:ital,opsz,wght@1,6..72,300;1,6..72,400&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400..800;1,400..600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/img/hero-towers.jpg">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<!--
+THESIS: The page is a glazed curtain wall. Frosted panes in a thin modernist grid over slow light; one pane, one statement. Refuses the dark-photo hero and accordion-list agency template.
+OWN-WORLD: Cool air-white ground, ink hairline mullions, frosted white glass (blur 24-30px, top highlight, soft offset shadow), drifting colour light in cobalt, sky, sage, amber and rose. Colour-team panes: cobalt, rose, vermilion, gold, white. Inter Tight 500 display, 400 body.
+STORY: Visitors see the towers through glass, read "Win the bid / Staff the mission / Ship the system", find their service bay, watch a proposal pass five coloured reviews, then choose a door and write in.
+FIRST VIEWPORT: Airy light ground; headline, lede and CTA set directly on it at left; at right a tall clear window onto the towers with a hairline mullion grid, one cobalt pane and a small glass caption.
+FORM: Glazier colour-field partition fused with the client's pinned glassmorphism brief; seed 5392a757.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+-->
   <a class="skip" href="#main">Skip to content</a>
-
-  <div class="grain" aria-hidden="true"></div>
 
   <header class="nav" data-nav>
     <a class="nav__brand" href="#top" aria-label="ASI Innovexa home">
       <svg class="mark" viewBox="70 70 860 860" aria-hidden="true"><defs><clipPath id="disc-nav"><circle cx="500" cy="500" r="420"/></clipPath></defs><g clip-path="url(#disc-nav)"><path class="q q--nw" d="M80 80 L592.12 80 L592.12 119.8 C592.12 317.1 515.39 393.82 318.1 393.82 L80 393.82 Z"/><path class="q q--ne" d="M606.18 80 L920 80 L920 393.82 L880.2 393.82 C682.9 393.82 606.18 317.1 606.18 119.8 Z"/><path class="q q--sw" d="M80 407.88 L318.1 407.88 C515.39 407.88 592.12 484.61 592.12 681.9 L592.12 920 L80 920 Z"/><path class="q q--se" d="M606.18 681.9 C606.18 484.61 682.9 407.88 880.2 407.88 L920 407.88 L920 920 L606.18 920 Z"/></g></svg>
-      <img class="nav__word" src="brand/asi-innovexa-wordmark.svg" alt="" width="2451" height="320">
+      <span class="nav__word" aria-hidden="true">ASI Innovexa</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="#capabilities" class="link">Capabilities</a>
-      <a href="#govcon" class="link">GovCon 360</a>
-      <a href="#proposals" class="link">Proposals</a>
-      <a href="#approach" class="link">Approach</a>
-      <a href="#sectors" class="link">Sectors</a>
-      <a href="#doors" class="link">Careers</a>
+      <ul class="dd-bar">
+        <li class="dd dd--mega" data-dd>
+          <button class="dd__btn" aria-expanded="false" aria-controls="dd-services">Services<i aria-hidden="true"></i></button>
+          <div class="dd__panel dd__panel--mega" id="dd-services">
+            <div class="dd__col">
+              <p class="dd__k">Win</p>
+              <a href="#svc-capture"><b>Capture Management</b><small>Find, qualify and shape the right bids</small></a>
+              <a href="#svc-proposals"><b>Proposal Writing</b><small>Compliant, persuasive, on time</small></a>
+            </div>
+            <div class="dd__col">
+              <p class="dd__k">Build</p>
+              <a href="#svc-web"><b>Web Development</b><small>Fast, accessible sites and portals</small></a>
+              <a href="#svc-software"><b>Software Design</b><small>Custom apps built around your team</small></a>
+              <a href="#svc-consulting"><b>IT Consulting</b><small>Practical advice on systems and cloud</small></a>
+            </div>
+            <div class="dd__col">
+              <p class="dd__k">Staff</p>
+              <a href="#svc-staffing"><b>IT Staffing</b><small>Contract, contract-to-hire, direct hire</small></a>
+              <a href="#svc-rpo"><b>Recruitment Process Outsourcing</b><small>A recruiting team inside your process</small></a>
+            </div>
+            <a class="dd__feature" href="#services">
+              <span>Seven Services, One Team</span>
+              <b>See How They Fit Together <i aria-hidden="true">&rarr;</i></b>
+            </a>
+          </div>
+        </li>
+        <li class="dd" data-dd>
+          <button class="dd__btn" aria-expanded="false" aria-controls="dd-industries">Industries<i aria-hidden="true"></i></button>
+          <div class="dd__panel" id="dd-industries">
+            <a href="#sectors"><b>Healthcare</b><small>Health tech teams and providers</small></a>
+            <a href="#sectors"><b>Technology &amp; IT</b><small>Software, cloud and data organizations</small></a>
+          </div>
+        </li>
+        <li class="dd" data-dd>
+          <button class="dd__btn" aria-expanded="false" aria-controls="dd-company">Company<i aria-hidden="true"></i></button>
+          <div class="dd__panel" id="dd-company">
+            <a href="#approach"><b>Our Approach</b><small>How an Engagement Runs</small></a>
+            <a href="#proposals"><b>Proposal Reviews</b><small>Five color-team reviews, every bid</small></a>
+            <a href="#doors"><b>Careers</b><small>Find your next role with us</small></a>
+          </div>
+        </li>
+        <li><a href="#contact" class="dd-bar__link">Contact</a></li>
+      </ul>
     </nav>
-    <a class="btn btn--signal nav__cta" href="#contact" data-magnetic><span>Start a conversation</span></a>
+    <a class="btn btn--signal nav__cta" href="#contact" data-magnetic><span>Start a Conversation</span></a>
     <button class="nav__toggle" aria-expanded="false" aria-controls="menu" data-menu-toggle>
       <span class="sr">Open menu</span><i></i><i></i>
     </button>
@@ -40,271 +83,207 @@
 
   <div class="menu" id="menu" data-menu hidden>
     <nav aria-label="Mobile">
-      <a href="#capabilities">Capabilities</a>
-      <a href="#govcon">GovCon 360</a>
-      <a href="#agencies">Agencies</a>
-      <a href="#proposals">Proposals</a>
-      <a href="#approach">Approach</a>
-      <a href="#sectors">Sectors</a>
-      <a href="#doors">Careers</a>
-      <a href="#contact">Contact</a>
+      <details class="menu__group">
+        <summary>Services</summary>
+        <div>
+          <a href="#svc-capture">Capture Management</a>
+          <a href="#svc-proposals">Proposal Writing</a>
+          <a href="#svc-web">Web Development</a>
+          <a href="#svc-software">Software Design</a>
+          <a href="#svc-consulting">IT Consulting</a>
+          <a href="#svc-staffing">IT Staffing</a>
+          <a href="#svc-rpo">Recruitment Process Outsourcing</a>
+        </div>
+      </details>
+      <details class="menu__group">
+        <summary>Industries</summary>
+        <div>
+          <a href="#sectors">Healthcare</a>
+          <a href="#sectors">Technology &amp; IT</a>
+        </div>
+      </details>
+      <details class="menu__group">
+        <summary>Company</summary>
+        <div>
+          <a href="#approach">Our Approach</a>
+          <a href="#proposals">Proposal Reviews</a>
+          <a href="#doors">Careers</a>
+        </div>
+      </details>
+      <a class="menu__top" href="#contact">Contact</a>
     </nav>
-    <p class="menu__foot">One partner from capture to delivery.</p>
+    <p class="menu__foot">From the first capture call to the people and systems that deliver.</p>
   </div>
 
   <main id="main">
-    <!-- HERO: the photo opens through the nova star -->
-    <section class="hero" id="top">
-      <div class="hero__frame" data-hero>
+    <!-- HERO: airy ground, a clear window onto the towers -->
+    <section class="hero" id="top" data-hero>
+      <div class="light" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i></div>
+      <div class="hero__copy">
+        <h1 class="hero__title">
+          <span class="line"><span>Win the Bid.</span></span>
+          <span class="line"><span>Staff the Mission.</span></span>
+          <span class="line"><span>Ship the System.</span></span>
+        </h1>
+        <p class="hero__lede">Winning the contract is half the job. We help you get there with sharp capture and proposal work, then stay on to build the software and find the people who deliver it.</p>
+        <div class="hero__ctas">
+          <a class="btn" href="#contact" data-magnetic><span>Start a Conversation</span></a>
+          <a class="link link--arrow" href="#services">See What We Do</a>
+        </div>
+      </div>
+      <figure class="hero__window" data-window>
         <img class="hero__img" src="assets/img/hero-towers.jpg" alt="Glass towers seen from street level against an overcast sky" width="2200" height="1467" fetchpriority="high">
-        <div class="hero__shade" aria-hidden="true"></div>
-        <div class="hero__content">
-          <h1 class="hero__title">
-            <span class="line"><span>Win the bid.</span></span>
-            <span class="line"><span>Staff the mission.</span></span>
-            <span class="line"><span>Ship the system.</span></span>
-          </h1>
-          <div class="hero__aside">
-            <p>ASI Innovexa is one accountable partner for federal, state and commercial teams: proposal writing, cleared and technical talent, and the technology that delivers on the contract.</p>
-            <div class="hero__ctas">
-              <a class="btn btn--bone" href="#contact" data-magnetic><span>Start a conversation</span></a>
-              <a class="btn btn--ghost" href="#capabilities"><span>See what we do</span></a>
-            </div>
-          </div>
-        </div>
-        <div class="hero__markets" aria-label="Markets we serve">
-          <span>Federal</span><span>State &amp; local</span><span>Commercial</span>
-        </div>
-      </div>
+        <span class="hero__grid" aria-hidden="true"></span>
+        <span class="hero__tint" aria-hidden="true"></span>
+        <figcaption class="hero__note">
+          <span class="hero__note-t">One Team from Capture to Delivery</span>
+          <ul>
+            <li><i style="--c: var(--cobalt)"></i>Capture &amp; Proposals</li>
+            <li><i style="--c: var(--sky)"></i>Software &amp; IT</li>
+            <li><i style="--c: var(--amber)"></i>Staffing &amp; RPO</li>
+          </ul>
+        </figcaption>
+      </figure>
     </section>
 
-    <!-- STATEMENT with inline image pills -->
+    <!-- STATEMENT -->
     <section class="statement" aria-labelledby="statement-h">
+      <div class="light" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i></div>
       <h2 id="statement-h" class="sr">Who we are</h2>
-      <p class="statement__text" data-words>
-        One team from the first
-        <span class="pill"><img src="assets/img/capitol.jpg" alt="" loading="lazy" width="1600" height="1067"></span>
-        capture call to the cleared
-        <span class="pill"><img src="assets/img/person-suit.jpg" alt="" loading="lazy" width="1200" height="1800"></span>
-        hire on day one, and the
-        <span class="pill"><img src="assets/img/code.jpg" alt="" loading="lazy" width="1400" height="933"></span>
-        software that keeps the program running.
-      </p>
+      <p class="statement__text" data-words>We help you find the right bid, write the proposal, hire the people and build the software that does the work.</p>
       <div class="statement__foot">
-        <p>Most contractors juggle a proposal shop, a staffing agency and an IT vendor, and lose time at every handoff. We sit across all three, so the people who write your win themes also know who will deliver them.</p>
-        <a class="link link--arrow" href="#approach">How an engagement runs</a>
+        <p>Handing work between a proposal writer, a recruiter and an IT vendor costs time and context. With us it stays in one place, so nothing gets lost between winning the work and doing it.</p>
+        <a class="link link--arrow" href="#approach">How an Engagement Runs</a>
       </div>
     </section>
 
-    <!-- AGENCIES: seal ledger -->
-    <section class="agencies" id="agencies" aria-labelledby="agencies-h">
-      <div class="agencies__head">
-        <p class="eyebrow">Proposal &amp; recruitment support</p>
-        <h2 id="agencies-h">Programs we’ve supported across the U.S. Intelligence Community</h2>
-        <p>Our proposal writers and cleared recruiters have worked on bids and staffing for programs serving these agencies and departments.</p>
-      </div>
-      <ul class="seals" data-reveal-group>
-        <li class="seal" style="--i:0"><img src="assets/seals/cia.webp" alt="Central Intelligence Agency" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">CIA</span></li>
-        <li class="seal" style="--i:1"><img src="assets/seals/nsa.webp" alt="National Security Agency" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">NSA</span></li>
-        <li class="seal" style="--i:2"><img src="assets/seals/dia.webp" alt="Defense Intelligence Agency" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">DIA</span></li>
-        <li class="seal" style="--i:3"><img src="assets/seals/nga.webp" alt="National Geospatial-Intelligence Agency" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">NGA</span></li>
-        <li class="seal" style="--i:4"><img src="assets/seals/nro.webp" alt="National Reconnaissance Office" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">NRO</span></li>
-        <li class="seal" style="--i:5"><img src="assets/seals/fbi.webp" alt="Federal Bureau of Investigation" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">FBI</span></li>
-        <li class="seal" style="--i:6"><img src="assets/seals/dhs.webp" alt="Department of Homeland Security" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">DHS</span></li>
-        <li class="seal" style="--i:7"><img src="assets/seals/state.webp" alt="Department of State" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">State</span></li>
-        <li class="seal" style="--i:8"><img src="assets/seals/treasury.webp" alt="Department of the Treasury" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">Treasury</span></li>
-        <li class="seal" style="--i:9"><img src="assets/seals/energy.webp" alt="Department of Energy" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">Energy</span></li>
-        <li class="seal" style="--i:10"><img src="assets/seals/justice.webp" alt="Department of Justice" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">Justice</span></li>
-        <li class="seal" style="--i:11"><img src="assets/seals/army.webp" alt="Department of the Army" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">Army</span></li>
-        <li class="seal" style="--i:12"><img src="assets/seals/navy.webp" alt="Department of the Navy" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">Navy</span></li>
-        <li class="seal" style="--i:13"><img src="assets/seals/air-force.webp" alt="Department of the Air Force" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">Air Force</span></li>
-        <li class="seal" style="--i:14"><img src="assets/seals/usmc.webp" alt="United States Marine Corps" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">Marine Corps</span></li>
-        <li class="seal" style="--i:15"><img src="assets/seals/coast-guard.webp" alt="United States Coast Guard" width="480" height="480" loading="lazy" decoding="async"><span aria-hidden="true">Coast Guard</span></li>
-      </ul>
-      <p class="agencies__note">Seals identify agencies whose programs our proposal and recruitment teams have supported. Their display does not imply endorsement by any agency or department.</p>
-    </section>
-
-    <!-- GOVCON 360: lifecycle bento -->
-    <section class="g360" id="govcon" aria-labelledby="g360-h">
+    <!-- SERVICES: a wall elevation, three bays, one pane per service -->
+    <section class="caps" id="services" aria-labelledby="caps-h">
       <div class="section-head">
-        <h2 id="g360-h">GovCon 360: every stage of the contract, under one roof</h2>
-        <p>Prepare, pursue, win and manage. Bring us in for one stage of the lifecycle, or hand us all four.</p>
-      </div>
-      <div class="bento" data-reveal-group>
-        <article class="tile tile--photo t-prepare">
-          <img src="assets/img/capitol.jpg" alt="" loading="lazy" width="1600" height="1067">
-          <div class="tile__body">
-            <span class="tile__k">01 · Prepare</span>
-            <h3>Ready to sell to government</h3>
-            <p>We assess where the business stands, then register and position it so contracting officers can find it and buy from it.</p>
-            <ul class="tile__tags"><li>SAM.gov registration</li><li>UEI &amp; CAGE codes</li><li>NAICS &amp; PSC mapping</li><li>Capability statements</li></ul>
-          </div>
-        </article>
-        <article class="tile t-certs">
-          <span class="tile__k">Set-aside certifications</span>
-          <h3>Qualify for the work reserved for you</h3>
-          <ul class="cloud"><li>8(a)</li><li>SDVOSB</li><li>VOSB</li><li>WOSB</li><li>EDWOSB</li><li>HUBZone</li><li>DBE</li><li>ACDBE</li><li>MBE</li><li>WBE</li><li>SBE</li><li>SWaM</li></ul>
-        </article>
-        <article class="tile tile--signal t-gsa">
-          <span class="tile__k">GSA Multiple Award Schedule</span>
-          <p class="tile__big" aria-hidden="true">MAS</p>
-          <p>Offer preparation, pricing narrative and post-award compliance, so agencies can order from you directly.</p>
-        </article>
-        <article class="tile t-pursue">
-          <span class="tile__k">02 · Pursue</span>
-          <h3>Capture management</h3>
-          <p>Agency forecasts, outreach and teaming partners lined up before the RFP drops.</p>
-          <ol class="pipe" aria-label="Capture stages"><li>Identify</li><li>Qualify</li><li>Shape</li><li>Bid</li></ol>
-        </article>
-        <a class="tile tile--ink t-win" href="#proposals">
-          <span class="tile__k">03 · Win</span>
-          <h3>Proposals &amp; grants</h3>
-          <p>Compliant responses to RFPs, RFQs and IDIQs, and grant applications written to the funder’s scoring criteria.</p>
-          <span class="dots"><i style="--c:#4C63F0"></i><i style="--c:#E9A6B8"></i><i style="--c:#E0524A"></i><i style="--c:#D1AB55"></i><i style="--c:#F4F4EE"></i><b>Five color-team reviews</b></span>
-        </a>
-        <article class="tile t-manage">
-          <span class="tile__k">04 · Manage</span>
-          <h3>Contract management</h3>
-          <p>Deliverables, modifications and performance records kept in order, so the recompete starts from strength.</p>
-          <ul class="tile__tags tile__tags--line"><li>Deliverables</li><li>Mods</li><li>CPARS</li><li>Recompete</li></ul>
-        </article>
-        <article class="tile tile--photo t-vehicles">
-          <img src="assets/img/justice.jpg" alt="" loading="lazy" width="1400" height="933">
-          <div class="tile__body">
-            <span class="tile__k">Contract vehicles</span>
-            <h3>On the vehicles agencies buy through</h3>
-            <div class="ticker"><ul><li>OASIS+</li><li>GSA MAS</li><li>GWACs</li><li>BPAs</li><li>IDIQs</li><li>SLED</li></ul><ul aria-hidden="true"><li>OASIS+</li><li>GSA MAS</li><li>GWACs</li><li>BPAs</li><li>IDIQs</li><li>SLED</li></ul></div>
-          </div>
-        </article>
-        <article class="tile t-it">
-          <span class="tile__k">Managed IT &amp; AI</span>
-          <h3>Operations that keep the program running</h3>
-          <p>Help desk, cloud operations and practical AI built into the workflows your contract already runs on.</p>
-        </article>
-        <article class="tile tile--mist t-who">
-          <span class="tile__k">Who we work with</span>
-          <p class="tile__quote">From first-time bidders to established primes.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- CAPABILITIES: interactive index -->
-    <section class="caps" id="capabilities" aria-labelledby="caps-h">
-      <div class="section-head">
-        <h2 id="caps-h">Seven ways we take work off your desk</h2>
-        <p>Hover to preview, select to open. Each practice works on its own or as part of one engagement.</p>
+        <h2 id="caps-h">Seven Services, One Team</h2>
+        <p>Use one, or bring us in for the whole stretch from opportunity to delivery.</p>
       </div>
 
-      <ul class="caps__list" data-caps>
-        <li class="cap" data-img="assets/img/writing.jpg">
-          <button class="cap__row" aria-expanded="false">
-            <span class="cap__name">GovCon proposals</span>
+      <div class="svc" data-svc>
+        <h3 class="svc__group">Win the Bid</h3>
+        <article class="cap is-active" id="svc-capture">
+          <button class="cap__row" aria-expanded="true" aria-controls="svc-capture-body">
+            <span class="cap__name">Capture Management</span>
+            <span class="cap__hint">Before the RFP</span>
+          </button>
+          <div class="cap__body" id="svc-capture-body"><div class="cap__inner">
+            <div class="cap__media"><img src="assets/img/justice.jpg" alt="" loading="lazy" width="1400" height="933"></div>
+            <div class="cap__copy">
+              <p class="cap__text">We track the opportunities worth your time, learn what the buyer cares about and line up teaming partners early, so when the solicitation drops you are already halfway there.</p>
+              <ul class="tags"><li>Opportunity Tracking</li><li>Bid / No-Bid</li><li>Customer Insight</li><li>Teaming</li></ul>
+            </div>
+          </div></div>
+        </article>
+        <article class="cap" id="svc-proposals">
+          <button class="cap__row" aria-expanded="false" aria-controls="svc-proposals-body">
+            <span class="cap__name">Proposal Writing</span>
             <span class="cap__hint">RFP, RFQ, IDIQ</span>
-            <span class="cap__icon" aria-hidden="true"></span>
           </button>
-          <div class="cap__body"><div>
-            <img src="assets/img/writing.jpg" alt="" loading="lazy" width="1400" height="933">
-            <p>From the first read of the solicitation to the final upload. We break down Sections L and M into a compliance matrix, build win themes evaluators can score, and run color-team reviews with tracked dispositions.</p>
-            <ul class="tags"><li>Compliance matrices</li><li>Win themes</li><li>Past performance</li><li>Color-team reviews</li><li>Shipley-aligned</li></ul>
+          <div class="cap__body" id="svc-proposals-body"><div class="cap__inner">
+            <div class="cap__media"><img src="assets/img/writing.jpg" alt="" loading="lazy" width="1400" height="933"></div>
+            <div class="cap__copy">
+              <p class="cap__text">Clear, compliant responses that are easy to score. We build the compliance matrix, shape win themes around what evaluators look for and run every draft through structured color-team reviews.</p>
+              <ul class="tags"><li>Compliance Matrices</li><li>Win Themes</li><li>Past Performance</li><li>Color-Team Reviews</li></ul>
+            </div>
           </div></div>
-        </li>
-        <li class="cap" data-img="assets/img/justice.jpg">
-          <button class="cap__row" aria-expanded="false">
-            <span class="cap__name">Federal &amp; SLED contracting</span>
-            <span class="cap__hint">OASIS+, IDIQ</span>
-            <span class="cap__icon" aria-hidden="true"></span>
+        </article>
+        <h3 class="svc__group">Ship the System</h3>
+        <article class="cap" id="svc-web">
+          <button class="cap__row" aria-expanded="false" aria-controls="svc-web-body">
+            <span class="cap__name">Web Development</span>
+            <span class="cap__hint">Sites &amp; Portals</span>
           </button>
-          <div class="cap__body"><div>
-            <img src="assets/img/justice.jpg" alt="" loading="lazy" width="1400" height="933">
-            <p>Qualification packages for contract vehicles like OASIS+, qualifying-project structuring scored against the matrix, and contract documentation kept audit-ready from award through performance.</p>
-            <ul class="tags"><li>Vehicle qualification</li><li>Qualifying projects</li><li>Contract compliance</li><li>Audit readiness</li></ul>
+          <div class="cap__body" id="svc-web-body"><div class="cap__inner">
+            <div class="cap__media"><img src="assets/img/code.jpg" alt="" loading="lazy" width="1400" height="933"></div>
+            <div class="cap__copy">
+              <p class="cap__text">Fast, accessible websites and portals that are simple to keep up to date, built to work on any device and to meet Section 508.</p>
+              <ul class="tags"><li>Websites</li><li>Portals</li><li>Accessibility</li><li>Performance</li></ul>
+            </div>
           </div></div>
-        </li>
-        <li class="cap" data-img="assets/img/team-table.jpg">
-          <button class="cap__row" aria-expanded="false">
-            <span class="cap__name">Staffing solutions</span>
-            <span class="cap__hint">US, India, global</span>
-            <span class="cap__icon" aria-hidden="true"></span>
+        </article>
+        <article class="cap" id="svc-software">
+          <button class="cap__row" aria-expanded="false" aria-controls="svc-software-body">
+            <span class="cap__name">Software Design</span>
+            <span class="cap__hint">Custom Apps</span>
           </button>
-          <div class="cap__body"><div>
-            <img src="assets/img/team-table.jpg" alt="" loading="lazy" width="1400" height="933">
-            <p>Contract, direct-hire and contract-to-hire placements for technical and business roles. Sourcing runs across time zones so a requirement opened at night has candidates by morning.</p>
-            <ul class="tags"><li>Contract</li><li>Direct hire</li><li>Contract-to-hire</li><li>Time-zone coverage</li></ul>
+          <div class="cap__body" id="svc-software-body"><div class="cap__inner">
+            <div class="cap__media"><img src="assets/img/circuit.jpg" alt="" loading="lazy" width="1400" height="933"></div>
+            <div class="cap__copy">
+              <p class="cap__text">Custom applications shaped around how your team actually works, from the first sketch through release and ongoing support.</p>
+              <ul class="tags"><li>Product Design</li><li>Full-Stack Builds</li><li>Cloud-Native</li><li>Support</li></ul>
+            </div>
           </div></div>
-        </li>
-        <li class="cap" data-img="assets/img/person-suit.jpg">
-          <button class="cap__row" aria-expanded="false">
-            <span class="cap__name">Cleared &amp; federal recruitment</span>
-            <span class="cap__hint">Key personnel</span>
-            <span class="cap__icon" aria-hidden="true"></span>
+        </article>
+        <article class="cap" id="svc-consulting">
+          <button class="cap__row" aria-expanded="false" aria-controls="svc-consulting-body">
+            <span class="cap__name">IT Consulting</span>
+            <span class="cap__hint">Plan &amp; Modernize</span>
           </button>
-          <div class="cap__body"><div>
-            <img src="assets/img/person-suit.jpg" alt="" loading="lazy" width="1200" height="1800">
-            <p>Recruiting for cleared and mission-critical roles, matched line by line to the statement of work. Clearance verification, screening and documentation are done before a résumé reaches you.</p>
-            <ul class="tags"><li>Cleared talent</li><li>SOW matching</li><li>Key personnel</li><li>Rapid fill</li></ul>
+          <div class="cap__body" id="svc-consulting-body"><div class="cap__inner">
+            <div class="cap__media"><img src="assets/img/meeting.jpg" alt="" loading="lazy" width="1400" height="933"></div>
+            <div class="cap__copy">
+              <p class="cap__text">Straight advice on systems, cloud and process, sized to your budget and the people you have, with a plan you can act on.</p>
+              <ul class="tags"><li>Technology Assessments</li><li>Cloud Migration</li><li>Process Improvement</li><li>Roadmaps</li></ul>
+            </div>
           </div></div>
-        </li>
-        <li class="cap" data-img="assets/img/workshop.jpg">
-          <button class="cap__row" aria-expanded="false">
-            <span class="cap__name">Recruitment process outsourcing</span>
-            <span class="cap__hint">Embedded pods</span>
-            <span class="cap__icon" aria-hidden="true"></span>
+        </article>
+        <h3 class="svc__group">Staff the Mission</h3>
+        <article class="cap" id="svc-staffing">
+          <button class="cap__row" aria-expanded="false" aria-controls="svc-staffing-body">
+            <span class="cap__name">IT Staffing</span>
+            <span class="cap__hint">Contract &amp; Direct Hire</span>
           </button>
-          <div class="cap__body"><div>
-            <img src="assets/img/workshop.jpg" alt="" loading="lazy" width="1400" height="933">
-            <p>A recruiter pod sized to your hiring plan, working inside your ATS and your tools. Scale it up for a contract ramp and back down when the program is staffed.</p>
-            <ul class="tags"><li>Embedded recruiters</li><li>Your ATS</li><li>Ramp planning</li></ul>
+          <div class="cap__body" id="svc-staffing-body"><div class="cap__inner">
+            <div class="cap__media"><img src="assets/img/team-table.jpg" alt="" loading="lazy" width="1400" height="933"></div>
+            <div class="cap__copy">
+              <p class="cap__text">Contract, contract-to-hire and direct-hire placements for technical roles, with candidates screened against the job before they reach you.</p>
+              <ul class="tags"><li>Contract</li><li>Contract-to-Hire</li><li>Direct Hire</li><li>Technical Roles</li></ul>
+            </div>
           </div></div>
-        </li>
-        <li class="cap" data-img="assets/img/meeting.jpg">
-          <button class="cap__row" aria-expanded="false">
-            <span class="cap__name">IT &amp; business consulting</span>
-            <span class="cap__hint">Modernize</span>
-            <span class="cap__icon" aria-hidden="true"></span>
+        </article>
+        <article class="cap" id="svc-rpo">
+          <button class="cap__row" aria-expanded="false" aria-controls="svc-rpo-body">
+            <span class="cap__name">Recruitment Process Outsourcing</span>
+            <span class="cap__hint">RPO</span>
           </button>
-          <div class="cap__body"><div>
-            <img src="assets/img/meeting.jpg" alt="" loading="lazy" width="1400" height="933">
-            <p>Technology assessments, cloud migration, process redesign and program governance. Practical advice tied to the budget and the people you actually have.</p>
-            <ul class="tags"><li>Technology assessments</li><li>Cloud migration</li><li>Process optimization</li><li>Program governance</li></ul>
+          <div class="cap__body" id="svc-rpo-body"><div class="cap__inner">
+            <div class="cap__media"><img src="assets/img/workshop.jpg" alt="" loading="lazy" width="1400" height="933"></div>
+            <div class="cap__copy">
+              <p class="cap__text">A recruiting team that works inside your hiring process and tools, scaling up when you are growing and back down when the roles are filled.</p>
+              <ul class="tags"><li>Embedded Recruiters</li><li>Your ATS</li><li>Hiring Plans</li><li>Scalable</li></ul>
+            </div>
           </div></div>
-        </li>
-        <li class="cap" data-img="assets/img/circuit.jpg">
-          <button class="cap__row" aria-expanded="false">
-            <span class="cap__name">Software, web &amp; cyber</span>
-            <span class="cap__hint">ATO-ready</span>
-            <span class="cap__icon" aria-hidden="true"></span>
-          </button>
-          <div class="cap__body"><div>
-            <img src="assets/img/circuit.jpg" alt="" loading="lazy" width="1400" height="933">
-            <p>Full-stack applications, websites and portals built with DevSecOps from the first commit. Section 508 accessible, cloud-native, and designed around FedRAMP and NIST 800-53 controls.</p>
-            <ul class="tags"><li>Web &amp; mobile apps</li><li>DevSecOps</li><li>Section 508</li><li>Zero Trust</li><li>NIST 800-53</li></ul>
-          </div></div>
-        </li>
-      </ul>
-      <div class="follower" aria-hidden="true" data-follower><img alt=""></div>
+        </article>
+      </div>
     </section>
 
-    <!-- PROPOSAL ROOM: color-team selector -->
+    <!-- PROPOSAL ROOM: color-team selector; the room takes the colour of the review -->
     <section class="room" id="proposals" aria-labelledby="room-h" data-room>
+      <div class="room__light" aria-hidden="true"><i></i><i></i></div>
       <div class="room__intro">
-        <h2 id="room-h">Every proposal passes five reviews before it ships</h2>
+        <h2 id="room-h">Every Proposal Passes Five Reviews Before It Ships</h2>
         <p>Color teams are how serious bids catch their own mistakes. Pick a review to see what it checks.</p>
       </div>
       <div class="room__chips" role="tablist" aria-label="Proposal reviews">
         <span class="room__blob" aria-hidden="true"></span>
-        <button role="tab" aria-selected="true" data-team="blue">Blue</button>
-        <button role="tab" aria-selected="false" data-team="pink">Pink</button>
-        <button role="tab" aria-selected="false" data-team="red">Red</button>
-        <button role="tab" aria-selected="false" data-team="gold">Gold</button>
-        <button role="tab" aria-selected="false" data-team="white">White</button>
+        <button role="tab" aria-selected="true" data-team="blue"><i></i>Blue</button>
+        <button role="tab" aria-selected="false" data-team="pink"><i></i>Pink</button>
+        <button role="tab" aria-selected="false" data-team="red"><i></i>Red</button>
+        <button role="tab" aria-selected="false" data-team="gold"><i></i>Gold</button>
+        <button role="tab" aria-selected="false" data-team="white"><i></i>White</button>
       </div>
-      <div class="room__panel" role="tabpanel" aria-live="polite">
+      <div class="room__panel glass" role="tabpanel" aria-live="polite">
         <div class="room__swatch" aria-hidden="true"><svg class="mark" viewBox="70 70 860 860" aria-hidden="true"><defs><clipPath id="disc-room"><circle cx="500" cy="500" r="420"/></clipPath></defs><g clip-path="url(#disc-room)"><path class="q q--nw" d="M80 80 L592.12 80 L592.12 119.8 C592.12 317.1 515.39 393.82 318.1 393.82 L80 393.82 Z"/><path class="q q--ne" d="M606.18 80 L920 80 L920 393.82 L880.2 393.82 C682.9 393.82 606.18 317.1 606.18 119.8 Z"/><path class="q q--sw" d="M80 407.88 L318.1 407.88 C515.39 407.88 592.12 484.61 592.12 681.9 L592.12 920 L80 920 Z"/><path class="q q--se" d="M606.18 681.9 C606.18 484.61 682.9 407.88 880.2 407.88 L920 407.88 L920 920 L606.18 920 Z"/></g></svg></div>
         <div class="room__copy">
           <p class="room__stage" data-room-stage>Strategy</p>
           <h3 data-room-title>Should we bid, and how do we win?</h3>
           <p data-room-text>We test the opportunity against your capabilities, map the customer's hot buttons, and set the win themes every section will carry.</p>
-          <ul class="room__checks" data-room-checks><li>Bid / no-bid call</li><li>Competitor read</li><li>Win themes</li></ul>
+          <ul class="room__checks" data-room-checks><li>Bid / No-Bid Call</li><li>Competitor Read</li><li>Win Themes</li></ul>
         </div>
       </div>
     </section>
@@ -313,26 +292,25 @@
     <section class="approach" id="approach" aria-labelledby="approach-h" data-approach>
       <div class="approach__sticky">
         <div class="approach__head">
-          <h2 id="approach-h">How an engagement runs</h2>
-          <p class="approach__hint">Swipe through the four steps.</p>
+          <h2 id="approach-h">How an Engagement Runs</h2>
           <div class="approach__bar" aria-hidden="true"><span data-approach-bar></span></div>
         </div>
         <ol class="approach__track" data-approach-track>
           <li class="step">
             <img src="assets/img/office-night.jpg" alt="Team working late in a glass-walled office" loading="lazy" width="1600" height="1067">
-            <div class="step__copy"><span class="step__n">1</span><h3>Discover</h3><p>A twenty-minute call to understand the outcome you need, the deadline and what decides it. You leave with a clear yes, no, or a better route.</p></div>
+            <div class="step__copy glass"><span class="step__n">1</span><h3>Discover</h3><p>A twenty-minute call to understand the outcome you need, the deadline and what decides it. You leave with a clear yes, no, or a better route.</p></div>
           </li>
           <li class="step">
             <img src="assets/img/workshop.jpg" alt="A workshop with a presenter and a team around a long table" loading="lazy" width="1400" height="933">
-            <div class="step__copy"><span class="step__n">2</span><h3>Align</h3><p>Scope, agreement and a named team. The people you meet before signing are the people accountable after it.</p></div>
+            <div class="step__copy glass"><span class="step__n">2</span><h3>Align</h3><p>Scope, agreement and a named team. The people you meet before signing are the people accountable after it.</p></div>
           </li>
           <li class="step">
             <img src="assets/img/floor.jpg" alt="An open-plan office floor full of people at work" loading="lazy" width="1400" height="933">
-            <div class="step__copy"><span class="step__n">3</span><h3>Deliver</h3><p>Short cycles with internal review before anything reaches you: a shortlist, a proposal volume, a release. Progress you can see every week.</p></div>
+            <div class="step__copy glass"><span class="step__n">3</span><h3>Deliver</h3><p>Short cycles with internal review before anything reaches you: a shortlist, a proposal volume, a release. Progress you can see every week.</p></div>
           </li>
           <li class="step">
             <img src="assets/img/server-woman.jpg" alt="An engineer walking through a server room with a laptop" loading="lazy" width="1400" height="933">
-            <div class="step__copy"><span class="step__n">4</span><h3>Sustain</h3><p>We stay after go-live and after placement: follow-ups with new hires, maintenance for systems, and a lessons-learned review for the next bid.</p></div>
+            <div class="step__copy glass"><span class="step__n">4</span><h3>Sustain</h3><p>We stay after go-live and after placement: follow-ups with new hires, maintenance for systems, and a lessons-learned review for the next bid.</p></div>
           </li>
         </ol>
       </div>
@@ -340,52 +318,49 @@
 
     <!-- STANDARDS -->
     <section class="standards" aria-labelledby="std-h">
+      <div class="light" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i></div>
       <div class="section-head">
-        <h2 id="std-h">Our working standards</h2>
-        <p>Commitments we hold ourselves to on every engagement, written down so you can hold us to them too.</p>
+        <h2 id="std-h">Our Working Standards</h2>
+        <p>A few promises we make on every engagement, so you always know what to expect from us.</p>
       </div>
       <dl class="standards__grid" data-reveal-group>
-        <div class="tile tile--ink std-a"><img src="assets/img/office-night.jpg" alt="" loading="lazy" width="1600" height="1067"><dt><span data-count="24">24</span><small>business hours</small></dt><dd>to a reply from a specialist, not a form letter.</dd></div>
+        <div class="tile tile--photo std-a"><img src="assets/img/office-night.jpg" alt="" loading="lazy" width="1600" height="1067"><dt><span data-count="24">24</span><small>business hours</small></dt><dd>to a reply from a specialist, not a form letter.</dd></div>
         <div class="tile std-b"><dt><span data-count="5">5</span><small>business days</small></dt><dd>to a first calibrated shortlist on a standard requisition.</dd></div>
         <div class="tile std-c"><dt><span data-count="48">48</span><small>hours</small></dt><dd>to a compliance matrix once the solicitation drops.</dd></div>
-        <div class="tile tile--signal std-d"><dt><span data-count="100">100</span><small>percent</small></dt><dd>of shortlists and proposal sections read by a senior specialist.</dd></div>
+        <div class="tile tile--cobalt std-d"><dt><span data-count="100">100</span><small>percent</small></dt><dd>of shortlists and proposal sections read by a senior specialist.</dd></div>
       </dl>
     </section>
 
-    <!-- SECTORS: draggable gallery -->
+    <!-- SECTORS -->
     <section class="sectors" id="sectors" aria-labelledby="sectors-h">
       <div class="section-head">
-        <h2 id="sectors-h">Where we work</h2>
-        <p>Drag, scroll or swipe through the sectors we staff, write for and build for.</p>
+        <h2 id="sectors-h">Where We Work</h2>
+        <p>The industries we write for, build for and hire for.</p>
       </div>
-      <div class="sectors__rail" data-rail tabindex="0" aria-label="Sectors, scrollable">
-        <article class="sector"><img src="assets/img/capitol.jpg" alt="The U.S. Capitol at the end of a wide avenue" loading="lazy" width="1600" height="1067"><div><h3>Federal &amp; defense</h3><p>Civilian agencies, defense programs and the primes that serve them.</p></div></article>
-        <article class="sector"><img src="assets/img/monument.jpg" alt="The Washington Monument behind cherry blossoms" loading="lazy" width="1400" height="933"><div><h3>State, local &amp; education</h3><p>Statewide IT vehicles, transit authorities and public school systems.</p></div></article>
-        <article class="sector"><img src="assets/img/health.jpg" alt="A clinician's hands at a laptop beside a stethoscope" loading="lazy" width="1400" height="933"><div><h3>Healthcare</h3><p>Health technology teams and providers that need critical hires fast.</p></div></article>
-        <article class="sector"><img src="assets/img/finance.jpg" alt="A trading dashboard with charts and metrics" loading="lazy" width="1400" height="933"><div><h3>Financial services</h3><p>Banking and insurance programs with large, regulated delivery teams.</p></div></article>
-        <article class="sector"><img src="assets/img/servers.jpg" alt="Rows of cabled server racks lit in the dark" loading="lazy" width="1400" height="933"><div><h3>Technology &amp; IT</h3><p>Software, cloud and data organizations that move faster than hiring can.</p></div></article>
-        <article class="sector"><img src="assets/img/orbit.jpg" alt="A satellite above Earth's cloud cover" loading="lazy" width="1600" height="1067"><div><h3>Aerospace</h3><p>Engineering programs where clearance and specialist skill both count.</p></div></article>
+      <div class="sectors__grid">
+        <article class="sector"><img src="assets/img/health.jpg" alt="A clinician's hands at a laptop beside a stethoscope" loading="lazy" width="1400" height="933"><div class="glass"><h3>Healthcare</h3><p>Health technology teams and providers that need critical hires fast.</p></div></article>
+        <article class="sector"><img src="assets/img/servers.jpg" alt="Rows of cabled server racks lit in the dark" loading="lazy" width="1400" height="933"><div class="glass"><h3>Technology &amp; IT</h3><p>Software, cloud and data organizations that move faster than hiring can.</p></div></article>
       </div>
     </section>
 
-    <!-- DOORS: leaf-shaped entry points -->
+    <!-- DOORS -->
     <section class="doors" id="doors" aria-labelledby="doors-h">
-      <h2 id="doors-h" class="doors__h">Choose your door</h2>
+      <h2 id="doors-h" class="doors__h">Choose Your Door</h2>
       <div class="doors__grid">
         <a class="door" href="#contact" data-door="hire">
           <span class="door__shape"><img src="assets/img/meeting.jpg" alt="" loading="lazy" width="1400" height="933"></span>
-          <span class="door__t">Hiring or bidding</span>
-          <span class="door__d">Request staffing, proposal support or a project. A specialist replies within a business day.</span>
+          <span class="door__t">Hiring or Bidding</span>
+          <span class="door__d">Tell us about the bid, the hire or the project. A specialist gets back to you within a business day.</span>
         </a>
-        <a class="door" href="mailto:careers@asiinnovexa.com?subject=Career%20interest" data-door="join">
+        <a class="door" href="#contact" data-door="join">
           <span class="door__shape"><img src="assets/img/server-woman.jpg" alt="" loading="lazy" width="1400" height="933"></span>
-          <span class="door__t">Looking for your next role</span>
-          <span class="door__d">Send your résumé and the work you want next. We match on skills, clearance and location.</span>
+          <span class="door__t">Looking for Your Next Role</span>
+          <span class="door__d">Tell us about the work you want next. We match on skills, experience and location.</span>
         </a>
         <a class="door" href="#contact" data-door="partner">
           <span class="door__shape"><img src="assets/img/team-table.jpg" alt="" loading="lazy" width="1400" height="933"></span>
-          <span class="door__t">Partnering with us</span>
-          <span class="door__d">Primes, integrators and staffing firms: team with us on bids and delivery.</span>
+          <span class="door__t">Partnering with Us</span>
+          <span class="door__d">Primes, integrators and staffing firms: let’s team up on bids and delivery.</span>
         </a>
       </div>
     </section>
@@ -393,29 +368,30 @@
     <!-- MISSION -->
     <section class="mission" aria-labelledby="mission-h">
       <img class="mission__img" src="assets/img/earth-night.jpg" alt="" loading="lazy" width="2200" height="1467">
-      <div class="mission__inner">
+      <div class="mission__inner glass glass--dark">
         <h2 id="mission-h" class="sr">Our mission</h2>
-        <blockquote>Technology does its best work when it’s aligned with the people who run it, the process around it, and the mission it serves.</blockquote>
-        <p>That’s why we bring talent, proposals and technology under one roof, and stay accountable for all three.</p>
+        <blockquote>Good work needs the right plan, the right people and the right tools, all pulling in the same direction.</blockquote>
+        <p>That’s why capture, proposals, technology and talent sit together here, with one team answerable for all of it.</p>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="light" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i></div>
       <div class="contact__lead">
-        <h2 id="contact-h">Tell us what you’re working on</h2>
-        <p>A specialist reads every message and replies within one business day. If it’s not a fit, we’ll say so and point you somewhere better.</p>
-        <a class="link link--arrow" href="mailto:hello@asiinnovexa.com">hello@asiinnovexa.com</a>
+        <h2 id="contact-h">Tell Us What You’re Working On</h2>
+        <p>A real person reads every message and replies within one business day. If we’re not the right fit, we’ll tell you and point you somewhere better.</p>
       </div>
-      <form class="form" data-form novalidate>
+      <form class="form glass" data-form novalidate>
         <fieldset class="form__need">
-          <legend>What do you need?</legend>
+          <legend>What Do You Need?</legend>
           <div class="chips">
-            <label><input type="checkbox" name="need" value="Proposal"><span>Proposal support</span></label>
-            <label><input type="checkbox" name="need" value="Staffing"><span>Staffing</span></label>
-            <label><input type="checkbox" name="need" value="Cleared"><span>Cleared recruitment</span></label>
-            <label><input type="checkbox" name="need" value="Technology"><span>Technology</span></label>
-            <label><input type="checkbox" name="need" value="Partnership"><span>Partnership</span></label>
+            <label><input type="checkbox" name="need" value="Capture"><span>Capture</span></label>
+            <label><input type="checkbox" name="need" value="Proposal"><span>Proposal Writing</span></label>
+            <label><input type="checkbox" name="need" value="Web &amp; software"><span>Web &amp; Software</span></label>
+            <label><input type="checkbox" name="need" value="IT consulting"><span>IT Consulting</span></label>
+            <label><input type="checkbox" name="need" value="IT staffing"><span>IT Staffing</span></label>
+            <label><input type="checkbox" name="need" value="RPO"><span>RPO</span></label>
           </div>
         </fieldset>
         <div class="field"><input id="f-name" name="name" autocomplete="name" placeholder=" " required><label for="f-name">Your name</label><i></i></div>
@@ -423,34 +399,36 @@
         <div class="field"><input id="f-org" name="org" autocomplete="organization" placeholder=" "><label for="f-org">Organization</label><i></i></div>
         <div class="field field--area"><textarea id="f-msg" name="message" rows="3" placeholder=" "></textarea><label for="f-msg">What’s the deadline, and what decides it?</label><i></i></div>
         <p class="form__error" data-form-error role="alert"></p>
-        <button class="btn btn--signal btn--lg" type="submit" data-magnetic><span>Send message</span></button>
+        <button class="btn btn--cobalt btn--lg" type="submit" data-magnetic><span>Send Message</span></button>
         <div class="form__done" data-form-done hidden>
           <svg class="mark" viewBox="70 70 860 860" aria-hidden="true"><defs><clipPath id="disc-done"><circle cx="500" cy="500" r="420"/></clipPath></defs><g clip-path="url(#disc-done)"><path class="q q--nw" d="M80 80 L592.12 80 L592.12 119.8 C592.12 317.1 515.39 393.82 318.1 393.82 L80 393.82 Z"/><path class="q q--ne" d="M606.18 80 L920 80 L920 393.82 L880.2 393.82 C682.9 393.82 606.18 317.1 606.18 119.8 Z"/><path class="q q--sw" d="M80 407.88 L318.1 407.88 C515.39 407.88 592.12 484.61 592.12 681.9 L592.12 920 L80 920 Z"/><path class="q q--se" d="M606.18 681.9 C606.18 484.61 682.9 407.88 880.2 407.88 L920 407.88 L920 920 L606.18 920 Z"/></g></svg>
-          <p><strong>Message sent.</strong> A specialist will reply within one business day.</p>
+          <p><strong>Your email app should open with the message ready.</strong> Send it from there and a specialist will reply within one business day.</p>
         </div>
       </form>
     </section>
   </main>
 
   <footer class="footer">
+    <div class="footer__light" aria-hidden="true"></div>
     <div class="footer__cols">
       <div>
-        <p class="footer__line">Technology. Talent. Transformation.</p>
+        <p class="footer__line">Win the bid. Staff the mission. Ship the system.</p>
+        <a class="btn btn--glass-dark" href="#contact"><span>Start a Conversation</span></a>
       </div>
-      <nav aria-label="Footer: capabilities">
-        <h3>Capabilities</h3>
-        <a href="#capabilities" class="link">GovCon proposals</a>
-        <a href="#govcon" class="link">GSA schedules &amp; certifications</a>
-        <a href="#govcon" class="link">Capture &amp; contract management</a>
-        <a href="#capabilities" class="link">Staffing</a>
-        <a href="#capabilities" class="link">Cleared recruitment</a>
-        <a href="#capabilities" class="link">Software &amp; cyber</a>
+      <nav aria-label="Footer: services">
+        <h3>Services</h3>
+        <a href="#svc-capture" class="link">Capture Management</a>
+        <a href="#svc-proposals" class="link">Proposal Writing</a>
+        <a href="#svc-web" class="link">Web Development</a>
+        <a href="#svc-software" class="link">Software Design</a>
+        <a href="#svc-consulting" class="link">IT Consulting</a>
+        <a href="#svc-staffing" class="link">IT Staffing</a>
+        <a href="#svc-rpo" class="link">RPO</a>
       </nav>
       <nav aria-label="Footer: company">
         <h3>Company</h3>
         <a href="#approach" class="link">Approach</a>
-        <a href="#agencies" class="link">Agencies</a>
-        <a href="#sectors" class="link">Sectors</a>
+        <a href="#sectors" class="link">Industries</a>
         <a href="#doors" class="link">Careers</a>
         <a href="#contact" class="link">Contact</a>
       </nav>
@@ -461,7 +439,7 @@
         <a href="#" class="link">Accessibility</a>
       </nav>
     </div>
-    <img class="footer__word" src="brand/asi-innovexa-wordmark-reverse.svg" alt="ASI Innovexa" width="2451" height="320" loading="lazy">
+    <p class="footer__word" aria-hidden="true">ASI Innovexa</p>
     <p class="footer__legal">© <span data-year>2026</span> ASI Innovexa. All rights reserved.</p>
   </footer>
 
