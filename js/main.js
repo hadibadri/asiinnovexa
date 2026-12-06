@@ -282,7 +282,7 @@
 
   /* ---------- Contact form ---------- */
   // Enquiries go to the whole team. Kept in script only, never printed on the page.
-  const CONTACT_EMAIL = ['sam', 'uri', 'atti'].map(n => n + '@asiinnovexa.com').join(',');
+  const CONTACT_EMAIL = 'connect@asiinnovexa.com';
   const form = $('[data-form]');
   const err = $('[data-form-error]', form);
   form.addEventListener('submit', e => {
