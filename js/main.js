@@ -281,11 +281,15 @@
   });
 
   /* ---------- Contact form ---------- */
-  // Enquiries go to the whole team. Kept in script only, never printed on the page.
+  // Sent by the server (api/contact.php). If the server can't send, hand the message to the
+  // visitor's email app and offer a copy-and-paste route for devices that have none.
   const CONTACT_EMAIL = 'connect@asiinnovexa.com';
   const form = $('[data-form]');
   const err = $('[data-form-error]', form);
-  form.addEventListener('submit', e => {
+  const done = $('[data-form-done]', form);
+  const submitBtn = $('button[type="submit"]', form);
+  let draft = '';
+  form.addEventListener('submit', async e => {
     e.preventDefault();
     const name = form.elements.name, email = form.elements.email;
     const bad = [];
@@ -294,17 +298,49 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) bad.push(email);
     if (bad.length) {
       bad.forEach(f => f.closest('.field').classList.add('is-bad'));
-      err.textContent = bad.length === 2 ? 'Add your name and a work email so we can reply.'
-        : bad[0] === name ? 'Add your name so we know who to reply to.' : 'Enter a work email like name@company.com.';
+      err.textContent = bad.length === 2 ? 'Add your name and email so we can reply.'
+        : bad[0] === name ? 'Add your name so we know who to reply to.' : 'Enter an email like name@company.com.';
       bad[0].focus();
       return;
     }
     err.textContent = '';
-    // No backend yet: hand the message to the visitor's mail client so nothing is lost.
-    const needs = $$('input[name="need"]:checked', form).map(i => i.value).join(', ') || 'Not specified';
-    const body = `Name: ${name.value}\nEmail: ${email.value}\nOrganization: ${form.elements.org.value}\nNeeds: ${needs}\n\n${form.elements.message.value}`;
-    location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('New enquiry from ' + name.value)}&body=${encodeURIComponent(body)}`;
-    $('[data-form-done]', form).hidden = false;
+    const needs = $$('input[name="need"]:checked', form).map(i => i.value).join(', ');
+    const payload = { name: name.value.trim(), email: email.value.trim(), org: form.elements.org.value.trim(),
+      needs, message: form.elements.message.value.trim(), website: form.elements.website.value };
+    submitBtn.disabled = true;
+    let sent = false;
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 20000);
+      const res = await fetch('api/contact.php', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload), signal: ctrl.signal });
+      clearTimeout(timer);
+      const data = await res.json().catch(() => ({}));
+      if (res.status === 400 || res.status === 429) {
+        err.textContent = data.message || 'Please check the form and try again.';
+        submitBtn.disabled = false;
+        return;
+      }
+      sent = res.ok && data.success === true;
+    } catch (_) { /* network or server unavailable: fall back below */ }
+    submitBtn.disabled = false;
+    $('[data-done-sent]', done).hidden = !sent;
+    $('[data-done-manual]', done).hidden = sent;
+    done.hidden = false;
+    if (sent) { form.reset(); return; }
+    draft = `Name: ${payload.name}\nEmail: ${payload.email}\nOrganization: ${payload.org}\nNeeds: ${needs || 'Not specified'}\n\n${payload.message}`;
+    location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('New enquiry from ' + payload.name)}&body=${encodeURIComponent(draft)}`;
+  });
+  $('[data-copy]', form).addEventListener('click', async ev => {
+    const text = `To: ${CONTACT_EMAIL}\nSubject: New enquiry\n\n${draft}`;
+    try { await navigator.clipboard.writeText(text); }
+    catch (_) {
+      const t = document.createElement('textarea');
+      t.value = text; t.setAttribute('readonly', '');
+      t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select(); document.execCommand('copy'); t.parentNode.removeChild(t);
+    }
+    ev.target.textContent = 'copied';
   });
 
   /* ---------- Hero parallax + one scroll loop for everything scroll-linked ---------- */

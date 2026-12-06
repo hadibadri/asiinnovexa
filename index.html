@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400..800;1,400..600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/img/hero-towers.jpg">
-  <link rel="stylesheet" href="css/style.css?v=20261205">
+  <link rel="stylesheet" href="css/style.css?v=20261207">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -395,14 +395,21 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
           </div>
         </fieldset>
         <div class="field"><input id="f-name" name="name" autocomplete="name" placeholder=" " required><label for="f-name">Your name</label><i></i></div>
-        <div class="field"><input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required><label for="f-email">Work email</label><i></i></div>
+        <div class="field"><input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required><label for="f-email">Email</label><i></i></div>
+        <div class="form__trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
         <div class="field"><input id="f-org" name="org" autocomplete="organization" placeholder=" "><label for="f-org">Organization</label><i></i></div>
         <div class="field field--area"><textarea id="f-msg" name="message" rows="3" placeholder=" "></textarea><label for="f-msg">What’s the deadline, and what decides it?</label><i></i></div>
         <p class="form__error" data-form-error role="alert"></p>
         <button class="btn btn--cobalt btn--lg" type="submit" data-magnetic><span>Send Message</span></button>
         <div class="form__done" data-form-done hidden>
           <svg class="mark" viewBox="70 70 860 860" aria-hidden="true"><defs><clipPath id="disc-done"><circle cx="500" cy="500" r="420"/></clipPath></defs><g clip-path="url(#disc-done)"><path class="q q--nw" d="M80 80 L592.12 80 L592.12 119.8 C592.12 317.1 515.39 393.82 318.1 393.82 L80 393.82 Z"/><path class="q q--ne" d="M606.18 80 L920 80 L920 393.82 L880.2 393.82 C682.9 393.82 606.18 317.1 606.18 119.8 Z"/><path class="q q--sw" d="M80 407.88 L318.1 407.88 C515.39 407.88 592.12 484.61 592.12 681.9 L592.12 920 L80 920 Z"/><path class="q q--se" d="M606.18 681.9 C606.18 484.61 682.9 407.88 880.2 407.88 L920 407.88 L920 920 L606.18 920 Z"/></g></svg>
-          <p><strong>Your email app should open with the message ready.</strong> Send it from there and a specialist will reply within one business day.</p>
+          <div class="form__done-copy">
+            <p data-done-sent><strong>Thanks, your message is on its way.</strong> A specialist will reply within one business day.</p>
+            <div data-done-manual hidden>
+              <p><strong>Your email app should open with the message ready.</strong> Send it from there and a specialist will reply within one business day.</p>
+              <p class="form__alt">Didn’t open? Email <a href="mailto:connect@asiinnovexa.com">connect@asiinnovexa.com</a> or <button type="button" class="form__copy" data-copy>copy your message</button> and paste it into any email.</p>
+            </div>
+          </div>
         </div>
       </form>
     </section>
@@ -444,6 +451,6 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   </footer>
 
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
-  <script src="js/main.js?v=20261206" defer></script>
+  <script src="js/main.js?v=20261207" defer></script>
 </body>
 </html>

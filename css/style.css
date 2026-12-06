@@ -444,6 +444,13 @@ main > section { position: relative; }
 .form .btn { justify-self: start; }
 .form__done { display: flex; gap: var(--s2); align-items: center; padding: var(--s3); border-radius: 14px; background: rgba(255, 255, 255, .8); }
 .form__done .mark { font-size: 34px; flex: none; }
+.form__done-copy { display: grid; gap: 8px; }
+.form__done-copy p { margin: 0; }
+.form__alt { font-size: 15px; color: var(--ink-2); }
+.form__alt a { color: var(--cobalt); text-underline-offset: 3px; }
+.form__copy { font: inherit; color: var(--cobalt); background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form .btn[disabled] { opacity: .6; pointer-events: none; }
 
 /* ---------- Footer ---------- */
 .footer { position: relative; margin: 0 var(--s2) var(--s2); border-radius: var(--r-lg); background: var(--ink); color: var(--bone); padding: var(--s6) var(--gutter) var(--s3); overflow: hidden; isolation: isolate; }
