@@ -423,6 +423,18 @@ main > section { position: relative; }
 .contact > *:not(.light) { position: relative; z-index: 1; }
 .contact__lead { display: grid; gap: var(--s3); position: sticky; top: 120px; }
 .contact__lead p { color: var(--ink-2); font-size: var(--t-lead); max-width: 40ch; }
+.reach { margin-top: var(--s2); max-width: 440px; }
+.reach__title { font: 600 14px/1 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 12px; }
+.reach__list { margin: 0; border-top: 1px solid rgba(11, 13, 18, .14); }
+.reach__list > div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; padding: 14px 0; border-bottom: 1px solid rgba(11, 13, 18, .14); }
+.reach__list dt { font-size: 15px; color: var(--ink-3); }
+.reach__list dd { margin: 0; }
+.reach__list a { font-weight: 500; font-size: 18px; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s var(--ease, ease), color .2s; }
+.reach__list a:hover, .reach__list a:focus-visible { color: var(--cobalt); background-size: 100% 1px; }
+.reach__list svg, .footer__reach svg { width: .8em; height: .8em; }
+.footer__reach { list-style: none; margin: var(--s2) 0 0; padding: 0; display: grid; gap: 8px; color: rgba(248, 249, 247, .78); }
+.footer__reach a { display: inline-flex; align-items: center; gap: 6px; }
+.footer__reach span { font-size: 13px; opacity: .6; margin-left: 6px; }
 .form { display: grid; gap: var(--s3); padding: clamp(24px, 3vw, 48px); background: rgba(250, 251, 252, .62); }
 .form__need { border: 0; padding: 0; margin: 0; }
 .form__need legend { font-weight: 600; margin-bottom: var(--s2); padding: 0; }
@@ -485,7 +497,7 @@ main > section { position: relative; }
   .standards__grid { grid-template-columns: 1fr 1fr; }
   .std-a { grid-column: span 2; grid-row: auto; min-height: 340px; }
   .contact { grid-template-columns: 1fr; gap: var(--s5); }
-  .contact__lead { position: static; }
+  .contact__lead { position: relative; top: 0; }
   .doors__grid { grid-template-columns: 1fr 1fr; }
   .footer__cols { grid-template-columns: 1fr 1fr 1fr; }
   .footer__cols > div:first-child { grid-column: 1 / -1; }
