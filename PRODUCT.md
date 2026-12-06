@@ -22,7 +22,7 @@ One team that covers the whole path from capture to delivery: bids, technology a
 ## Operating Context
 - Proposals go through five color-team reviews (Blue, Pink, Red, Gold, White); the site shows this as an interactive section.
 - Working standards shown on the site: 24 / 5 / 48 / 100.
-- The contact form has no backend: it opens the visitor's email client addressed to connect@asiinnovexa.com. Job applications go to careers@asiinnovexa.com.
+- The contact form has no backend: it opens the visitor's email client addressed to connect@asiinnovexa.com. Job applications go to hr@asiinnovexa.com.
 
 ## Capabilities and Constraints
 - Seven services, exact names: Capture Management, Proposal Writing, Web Development, Software Design, IT Consulting, IT Staffing, Recruitment Process Outsourcing (RPO).
