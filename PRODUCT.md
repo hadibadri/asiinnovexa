@@ -39,7 +39,7 @@ One team that covers the whole path from capture to delivery: bids, technology a
 - Voice: short, plain, human; "a straight answer".
 
 ## Evidence on Hand
-Photography in assets/img/ (hero-towers, justice, writing, code, circuit, meeting, team-table, workshop, health, servers and others). No testimonials, client logos, case studies or metrics beyond the working standards; do not invent any.
+Photography in assets/img/ (hero-whitehouse, hero-towers, justice, writing, code, circuit, meeting, team-table, workshop, health, servers and others). No testimonials, client logos, case studies or metrics beyond the working standards; do not invent any.
 
 ## Product Principles
 1. One partner, whole path: every section should reinforce bid-to-delivery continuity.

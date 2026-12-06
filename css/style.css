@@ -212,7 +212,7 @@ h3, h4 { font: 500 var(--t-h3)/1.12 var(--f-display); letter-spacing: -.025em; t
 .menu__foot { margin-top: var(--s5); color: var(--ink-3); }
 @media (max-height: 640px) { .menu__foot { margin-top: var(--s4); } }
 
-/* ---------- Hero: airy ground, a clear window onto the towers ---------- */
+/* ---------- Hero: airy ground, a clear window onto the White House ---------- */
 .hero {
   position: relative; overflow: hidden; isolation: isolate;
   min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: end;
