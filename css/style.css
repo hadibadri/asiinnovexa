@@ -395,6 +395,45 @@ main > section { position: relative; }
 .sector .glass { position: relative; padding: var(--s4); width: min(460px, 100%); display: grid; gap: var(--s1); background: rgba(248, 249, 250, .74); }
 .sector p { color: var(--ink-2); }
 
+/* Agency seals: a dark ledger closing Where We Work */
+.agencies { position: relative; isolation: isolate; overflow: hidden; max-width: 1440px; margin: var(--s6) auto 0; margin-inline: max(var(--gutter), calc((100% - 1440px) / 2)); border-radius: var(--r-lg); background: var(--ink); color: var(--bone); padding: var(--s6) var(--s5) var(--s5); }
+.agencies::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 55%; width: 90vmax; height: 90vmax; translate: -50% -50%; background: radial-gradient(closest-side, rgba(110, 123, 255, .16), transparent 70%); animation: halo 14s ease-in-out infinite alternate; }
+@keyframes halo { to { translate: -42% -58%; scale: 1.15; } }
+.agencies__head { display: grid; grid-template-columns: 1.618fr 1fr; gap: var(--s3) var(--s5); align-items: end; margin-bottom: var(--s5); }
+.agencies__head .eyebrow { grid-column: 1 / -1; margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--cobalt-lt); }
+.agencies__head h2 { max-width: 18ch; color: var(--bone); }
+.agencies__head > p:last-child { color: rgba(248, 249, 247, .65); max-width: 36ch; justify-self: end; }
+.seals { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 1px; margin: 0; background: rgba(248, 249, 247, .1); border-radius: var(--r-md); overflow: hidden; box-shadow: 0 0 0 1px rgba(248, 249, 247, .1); }
+.seal { position: relative; display: grid; justify-items: center; align-content: center; gap: var(--s2); aspect-ratio: 1 / 1.12; background: var(--ink); padding: var(--s3) var(--s1); perspective: 600px; }
+.seal::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 50% at 50% 42%, rgba(110, 123, 255, .22), transparent 70%); opacity: 0; transition: opacity .6s var(--ease); }
+.seal img { position: relative; width: 64%; filter: drop-shadow(0 13px 21px rgba(0, 0, 0, .45)); transition: transform .9s var(--ease); }
+.seal span { position: relative; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: rgba(248, 249, 247, .5); text-align: center; line-height: 1.2; transition: color .4s; }
+@media (hover: hover) {
+  .seal:hover::before { opacity: 1; }
+  .seal:hover img { transform: translateY(-6px) scale(1.07) rotate(-4deg); }
+  .seal:hover span { color: var(--bone); }
+}
+.js .seal img { opacity: 0; transform: rotateY(-90deg) scale(.8); transition: opacity .8s var(--ease), transform 1.1s var(--ease); transition-delay: calc(var(--i) * 45ms); }
+.js .seals.is-in .seal img { opacity: 1; transform: none; }
+.js .seals.is-in .seal:hover img { transition-delay: 0s; }
+.agencies__note { margin: var(--s4) auto 0; font-size: 13px; color: rgba(248, 249, 247, .45); max-width: 70ch; text-align: center; }
+@media (max-width: 1080px) {
+  .agencies { padding: var(--s5) var(--s3) var(--s4); }
+  .agencies__head { grid-template-columns: 1fr; }
+  .agencies__head > p:last-child { justify-self: start; }
+  .seals { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .agencies { margin-inline: 8px; padding: var(--s4) 14px var(--s3); }
+  .seal { padding: var(--s2) 4px; gap: var(--s1); }
+  .seal img { width: 72%; }
+  .seal span { font-size: 9px; letter-spacing: .03em; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .agencies::before { animation: none; }
+  .js .seal img { opacity: 1; transform: none; }
+}
+
 /* ---------- Doors ---------- */
 .doors { padding: 0 var(--gutter) var(--section); max-width: 1440px; margin: 0 auto; }
 .doors__h { margin-bottom: var(--s5); }

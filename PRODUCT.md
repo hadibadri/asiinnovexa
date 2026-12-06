@@ -33,7 +33,9 @@ One team that covers the whole path from capture to delivery: bids, technology a
 - Name: ASI Innovexa (LinkedIn page keeps "ASI Innovexa Gov Solutions").
 - Star mark (four-quadrant disc with nova star) stays.
 - Typeface: Inter Tight (client asked for a professional grotesk).
-- Never claim state, local or government work; never mention financial, federal & defense or aerospace sectors; never use hello@asiinnovexa.com.
+- The agency seal ledger (U.S. Intelligence Community programs supported, with its non-endorsement note) sits at the end of Where We Work. Never mention financial or aerospace sectors; never use hello@asiinnovexa.com.
+- Where We Work domains: Cybersecurity, Networking, AI & Machine Learning, Data & Cloud, Administrative Services, Janitorial Services.
+- Copy speaks as "our team", never "a specialist", and avoids "we don't do X" lines.
 - Voice: short, plain, human; "a straight answer".
 
 ## Evidence on Hand
