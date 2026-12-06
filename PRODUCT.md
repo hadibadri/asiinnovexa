@@ -25,7 +25,7 @@ One team that covers the whole path from capture to delivery: bids, technology a
 - The contact form has no backend: it opens the visitor's email client addressed to connect@asiinnovexa.com. Job applications go to hr@asiinnovexa.com.
 
 ## Capabilities and Constraints
-- Seven services, exact names: Capture Management, Proposal Writing, Web Development, Software Design, IT Consulting, IT Staffing, Recruitment Process Outsourcing (RPO).
+- Ten services, exact names: Capture Management, Proposal Writing, Web Development, Software Design, IT Consulting, IT Modernization, UI/UX Design, Accessibility, IT Staffing, Recruitment Process Outsourcing (RPO).
 - Industries: Healthcare, Technology & IT only.
 - Static site: index.html, css/style.css, js/main.js, Lenis smooth scrolling. Hosted on GitHub Pages; asiinnovexa.com is separate hosting updated manually.
 

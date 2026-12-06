@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Email Signature | ASI Innovexa</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+  :root { --ink: #0E1120; --ink-2: #3D4250; --ink-3: #5B6070; --cobalt: #1F2EDB; --air: #EEF1F4; --line: rgba(14, 17, 32, .12); }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 "Inter Tight", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--air); }
+  main { max-width: 1120px; margin: 0 auto; padding: 48px 20px 80px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 36px; }
+  header img { height: 30px; width: auto; }
+  header a { color: var(--ink-3); font-size: 14px; }
+  h1 { font-size: clamp(30px, 4vw, 48px); line-height: 1.05; letter-spacing: -.03em; font-weight: 500; margin: 0 0 10px; }
+  .lede { color: var(--ink-2); max-width: 60ch; margin: 0 0 36px; }
+  .grid { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 24px; align-items: start; }
+  .card { background: rgba(255, 255, 255, .78); border: 1px solid rgba(255, 255, 255, .9); box-shadow: 0 0 0 1px rgba(14, 17, 32, .06), 0 30px 60px -32px rgba(23, 32, 74, .35); border-radius: 20px; padding: 24px; }
+  form { display: grid; gap: 14px; }
+  label { display: grid; gap: 6px; font-size: 14px; font-weight: 500; }
+  label small { font-weight: 400; color: var(--ink-3); }
+  input, select { font: inherit; font-size: 15px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); width: 100%; }
+  input:focus, select:focus { outline: 2px solid var(--cobalt); outline-offset: 1px; }
+  .k { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 12px; }
+  .preview { background: #fff; border-radius: 12px; border: 1px solid var(--line); padding: 28px 24px; overflow-x: auto; }
+  .preview.dark { background: #1F1F1F; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; align-items: center; }
+  button { font: inherit; font-size: 15px; font-weight: 500; border: 0; border-radius: 999px; padding: 11px 20px; cursor: pointer; background: var(--ink); color: #fff; }
+  button.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+  .status { font-size: 14px; color: var(--cobalt); min-height: 1.5em; }
+  .help { margin-top: 24px; }
+  .help h2 { font-size: 20px; font-weight: 600; margin: 0 0 12px; letter-spacing: -.01em; }
+  details { border-top: 1px solid var(--line); padding: 12px 0; }
+  details:last-child { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 500; }
+  details ol { margin: 10px 0 0; padding-left: 20px; color: var(--ink-2); }
+  details li { margin: 4px 0; }
+  textarea { width: 100%; min-height: 140px; font: 12px/1.4 ui-monospace, Consolas, monospace; border: 1px solid var(--line); border-radius: 10px; padding: 10px; margin-top: 12px; display: none; }
+  textarea.on { display: block; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../assets/email/asi-innovexa-logo.png" alt="ASI Innovexa">
+    <a href="../">asiinnovexa.com</a>
+  </header>
+  <h1>Your Email Signature</h1>
+  <p class="lede">Fill in your details, copy the signature and paste it into Outlook, Gmail or Apple Mail. The logo loads from asiinnovexa.com, so it stays sharp and up to date.</p>
+
+  <div class="grid">
+    <div class="card">
+      <form id="f" autocomplete="off">
+        <label>Full Name<input name="name" placeholder="Dr Sameer Khurshid"></label>
+        <label>Designation<input name="title" placeholder="Founder"></label>
+        <label>Email<input name="email" type="email" placeholder="name@asiinnovexa.com"></label>
+        <label>Phone <small>Optional, with country code</small><input name="phone" type="tel" placeholder="+1 713 000 0000"></label>
+        <label>Office <small>Optional</small>
+          <select name="office">
+            <option value="">None</option>
+            <option>Corporate Office, South Delhi, India</option>
+            <option>Houston, Texas, United States</option>
+            <option>Leeds, United Kingdom</option>
+          </select>
+        </label>
+        <label>Personal LinkedIn <small>Optional, full URL</small><input name="li" type="url" placeholder="https://www.linkedin.com/in/your-name"></label>
+      </form>
+    </div>
+
+    <div>
+      <div class="card">
+        <p class="k">Preview</p>
+        <div class="preview" id="preview"></div>
+        <div class="row">
+          <button type="button" id="copy">Copy Signature</button>
+          <button type="button" class="ghost" id="code">Show HTML</button>
+          <button type="button" class="ghost" id="dark">Dark Mode Preview</button>
+          <span class="status" id="status" role="status"></span>
+        </div>
+        <textarea id="html" readonly aria-label="Signature HTML"></textarea>
+      </div>
+
+      <div class="card help">
+        <h2>Add It to Your Email</h2>
+        <details open><summary>Outlook (new Outlook for Windows and Outlook on the web)</summary>
+          <ol><li>Click <b>Copy Signature</b> above.</li><li>Go to Settings, then Accounts, then Signatures.</li><li>Choose <b>New signature</b>, give it a name and paste with Ctrl+V.</li><li>Set it as the default for new messages and replies, then Save.</li></ol></details>
+        <details><summary>Outlook (classic desktop app)</summary>
+          <ol><li>Click <b>Copy Signature</b>.</li><li>Go to File, then Options, then Mail, then Signatures.</li><li>Click <b>New</b>, name it and paste into the edit box.</li><li>Pick it under “New messages” and “Replies/forwards”, then OK.</li></ol></details>
+        <details><summary>Outlook on iPhone or Android</summary>
+          <ol><li>Open this page on your computer and email the signature to yourself, or paste it into Outlook on the web first.</li><li>In the app, go to Settings, then Signature, and paste. Mobile apps may show the text without the logo.</li></ol></details>
+        <details><summary>Gmail</summary>
+          <ol><li>Click <b>Copy Signature</b>.</li><li>Go to Settings, then See all settings, then General, then Signature.</li><li>Create a new signature, paste, and choose it for new emails and replies.</li><li>Scroll down and click Save Changes.</li></ol></details>
+        <details><summary>Apple Mail</summary>
+          <ol><li>Click <b>Copy Signature</b>.</li><li>Go to Mail, then Settings, then Signatures, and click +.</li><li>Untick “Always match my default message font”, then paste.</li></ol></details>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+(() => {
+  const SITE = 'https://asiinnovexa.com';
+  const LOGO = SITE + '/assets/email/asi-innovexa-logo.png';
+  const COMPANY_LI = 'https://www.linkedin.com/company/asi-innovexa-gov-solutions/';
+  const f = document.getElementById('f');
+  const preview = document.getElementById('preview');
+  const out = document.getElementById('html');
+  const status = document.getElementById('status');
+  const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const font = "font-family:Arial,Helvetica,sans-serif;";
+  const a = (href, text, extra = '') => `<a href="${esc(href)}" style="color:#1F2EDB;text-decoration:none;${extra}">${esc(text)}</a>`;
+
+  function build() {
+    const v = Object.fromEntries(new FormData(f));
+    const name = v.name.trim() || 'Your Name'; v.title = v.title.trim() ? v.title : 'Your Designation'; v.email = v.email.trim() ? v.email : 'name@asiinnovexa.com';
+    const lines = [];
+    if (v.email.trim()) lines.push(`<span style="color:#5B6070;">Email</span>&nbsp;&nbsp;${a('mailto:' + v.email.trim(), v.email.trim())}`);
+    if (v.phone.trim()) lines.push(`<span style="color:#5B6070;">Phone</span>&nbsp;&nbsp;${a('tel:' + v.phone.replace(/[^\d+]/g, ''), v.phone.trim())}`);
+    lines.push(`<span style="color:#5B6070;">Web</span>&nbsp;&nbsp;&nbsp;&nbsp;${a(SITE, 'asiinnovexa.com')}`);
+    const links = [a(COMPANY_LI, 'Company LinkedIn')];
+    if (v.li.trim()) links.push(a(v.li.trim(), 'My LinkedIn'));
+    return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;${font}color:#0E1120;">
+<tr><td style="padding:0 0 12px 0;${font}">
+<div style="font-size:16px;line-height:20px;font-weight:bold;color:#0E1120;${font}">${esc(name)}</div>
+${v.title.trim() ? `<div style="font-size:13px;line-height:18px;color:#3D4250;${font}">${esc(v.title.trim())}</div>` : ''}
+</td></tr>
+<tr><td style="padding:0 0 12px 0;border-top:2px solid #1F2EDB;line-height:0;font-size:0;">&nbsp;</td></tr>
+<tr><td style="padding:0 0 10px 0;"><a href="${SITE}" style="text-decoration:none;"><img src="${LOGO}" width="200" height="34" alt="ASI Innovexa" style="display:block;width:200px;height:34px;border:0;"></a></td></tr>
+<tr><td style="font-size:13px;line-height:20px;color:#0E1120;${font}">${lines.join('<br>')}</td></tr>
+${v.office ? `<tr><td style="padding:6px 0 0 0;font-size:12px;line-height:18px;color:#5B6070;${font}">${esc(v.office)}</td></tr>` : ''}
+<tr><td style="padding:8px 0 0 0;font-size:12px;line-height:18px;${font}">${links.join('&nbsp;&nbsp;|&nbsp;&nbsp;')}</td></tr>
+</table>`;
+  }
+  function render() { const h = build(); preview.innerHTML = h; out.value = h; status.textContent = ''; }
+  f.addEventListener('input', render);
+  f.addEventListener('change', render);
+  render();
+
+  document.getElementById('copy').addEventListener('click', async () => {
+    const h = build();
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([h], { type: 'text/html' }),
+        'text/plain': new Blob([preview.innerText], { type: 'text/plain' })
+      })]);
+    } catch (_) {
+      const r = document.createRange(); r.selectNodeContents(preview);
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      document.execCommand('copy'); s.removeAllRanges();
+    }
+    status.textContent = 'Copied. Now paste it into your email settings.';
+  });
+  document.getElementById('code').addEventListener('click', e => {
+    const on = out.classList.toggle('on');
+    e.target.textContent = on ? 'Hide HTML' : 'Show HTML';
+  });
+  document.getElementById('dark').addEventListener('click', e => {
+    const on = preview.classList.toggle('dark');
+    e.target.textContent = on ? 'Light Mode Preview' : 'Dark Mode Preview';
+  });
+})();
+</script>
+</body>
+</html>
