@@ -288,7 +288,8 @@ main > section { position: relative; }
 .cap__row { width: 100%; display: flex; align-items: baseline; justify-content: space-between; gap: var(--s3); padding: 16px 0; text-align: left; border-top: 1px solid var(--mullion); }
 .cap__name { display: inline-flex; align-items: baseline; font: 500 clamp(21px, 1.2vw + 12px, 32px)/1.15 var(--f-display); letter-spacing: -.03em; color: var(--ink-3); transition: color .4s var(--ease); }
 .cap__name::before { content: ""; flex: none; width: 0; height: .32em; margin-right: 0; border-radius: 2px; background: var(--cobalt); transform: translateY(-.08em); transition: width .6s var(--ease), margin .6s var(--ease); }
-.cap__hint { flex: none; font-size: 13px; font-weight: 500; color: var(--ink-3); white-space: nowrap; }
+.cap__hint { flex: 0 1 auto; max-width: 14em; font-size: 13px; line-height: 1.35; font-weight: 500; color: var(--ink-3); text-align: right; text-wrap: balance; }
+@media (min-width: 1081px) { #svc-capture .cap__name { flex: none; } }
 .cap__row:hover .cap__name, .cap.is-active .cap__name { color: var(--ink); }
 .cap.is-active .cap__name::before { width: .32em; margin-right: .4em; }
 /* Desktop: every body shares one window at the right; the active one shows */
@@ -394,6 +395,9 @@ main > section { position: relative; }
 .sector:hover img { transform: scale(1.04); }
 .sector .glass { position: relative; padding: var(--s4); width: min(460px, 100%); display: grid; gap: var(--s1); background: rgba(248, 249, 250, .74); }
 .sector p { color: var(--ink-2); }
+.sectors__more { max-width: 1440px; margin: var(--s4) auto 0; padding: 0 var(--gutter); font: 500 clamp(22px, 2vw, 30px)/1.1 var(--f-display); letter-spacing: -.02em; color: var(--ink-2); text-align: center; }
+/* The nav keeps "Start a Conversation" on screen on desktop, so the hero and footer copies only show on phones */
+@media (min-width: 761px) { .hero__cta, .footer__cta { display: none; } }
 
 /* Agency seals: a dark ledger closing Where We Work */
 .agencies { position: relative; isolation: isolate; overflow: hidden; max-width: 1440px; margin: var(--s6) auto 0; margin-inline: max(var(--gutter), calc((100% - 1440px) / 2)); border-radius: var(--r-lg); background: var(--ink); color: var(--bone); padding: var(--s6) var(--s5) var(--s5); }
@@ -609,6 +613,7 @@ main > section { position: relative; }
   .hero__note ul { gap: 4px 12px; }
   .statement__text { font-size: clamp(27px, 8.4vw, 34px); }
   .cap__row { flex-direction: column; align-items: flex-start; gap: 4px; padding: 14px 0; }
+  .cap__hint { text-align: left; max-width: none; }
   .cap__name { font-size: 22px; }
   .room { padding: var(--s5) 14px; }
   .room__panel { padding: 18px; }
